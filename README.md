@@ -1,5 +1,4 @@
-Drug Labels and Side Effects Analysis
-
+DRUG LABELS AND SIDE EFFECTS
 Power BI Data Analytics Mini Project
 
 PART 1: PROJECT OVERVIEW
